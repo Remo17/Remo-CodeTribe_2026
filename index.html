@@ -1,63 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Remo's Portfolio - Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="Files/RLogo.png" alt="logo" height="40">
-        <nav class="navbar">
-            <ul>
-                <li><a href="index.html">Home</a> | </li>
-                <li><a href="Pages/about.html">About Me</a></li>
-                <li><a href="Pages/contact.html">Contact Us</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <img src="Files/RLogo.png" alt="logo" height="40">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Pages/about.html">About Me</a></li>
+            <li><a href="Pages/contact.html">Contact Remo</a></li>
+        </ul>
+    </nav>
+</header>
     
-    <hr>
+<hr>
 
-    <main>
-        <section id="home">
-            <center>
-                <video width="600" controls>
-                    <source src="Files/Remo_Rugby.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </center>
-        </section>
+<main>
+    <section id="home">
+        <center>
+            <video width="600" controls>
+                <source src="Files/Remo_Rugby.mp4" type="video/mp4">
+            </video>
+        </center>
+    </section>
 
-        <br>
+    <br>
 
-        <section id="about">
-            <img src="Files/RemoCircle.png" alt="Remo's Headshot" align="right" width="150" height="150">
+    <section id="about">
+        <div class="bio-text">
             <h1>Remo Tjia</h1>
             <p>Hi, I am Remo! I am an aspiring software developer currently learning the ropes at the CodeTribe bootcamp.</p>
             <p>When I'm not coding or studying at the University of Limpopo, my real heartbeat is for rugby and staying active with plenty of other sports.</p>
-        </section>
-        
-        <br clear="all">
-    </main>
-
-    <br><br>
-
-    <footer>
-        <hr>
-        <a href="Pages/contact.html" align="right"><b>CONTACT ME</b></a>
-
-        <div>
-            <p>
-                <a href="https://twitter.com/codetribe_za" target="_blank">X</a> | 
-                <a href="https://facebook.com/codetribeza" target="_blank">Facebook</a> | 
-                <a href="https://instagram.com/codetribe_za" target="_blank">Instagram</a>
-            </p>
-            <p><b>Address here</b><br>
-            Room 3040, MBK, University of Limpopo</p>
         </div>
-    </footer>
+        <img src="Files/RemoCircle.png" alt="Remo's Headshot" class="profile-pic">
+    </section>
+        
+    <br>
+</main>
+
+<footer>
+    <hr>
+    <a href="Pages/contact.html"><b>Contact Remo</b></a>
+
+    <div>
+        <p>
+            <a href="https://twitter.com/codetribe_za">X</a> | 
+            <a href="https://facebook.com/codetribeza">Facebook</a> | 
+            <a href="https://instagram.com/codetribe_za">Instagram</a>
+        </p>
+        <p><b>My Address here</b><br>
+        Room 3040, MBK, University of Limpopo</p>
+    </div>
+</footer>
 
 </body>
 </html>

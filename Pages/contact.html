@@ -1,90 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Remo's Portfolio - Contact Us</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-    <header>
-        <img src="../Files/RLogo.png" alt="logo" height="40">
-        <nav class="navbar">
-            <ul>
-                <li><a href="../index.html">Home</a> | </li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <img src="../Files/RLogo.png" alt="logo" height="40">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+        
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="contact.html">Contact Remo</a></li>
+        </ul>
+    </nav>
+</header>
     
-    <hr>
+<hr>
 
-    <main>
-        <section id="contact">
-            <h1>Let's Connect</h1>
+<main>
+    <section id="contact">
+        <h1>Let's Connect</h1>
             
-            <form>
-                <div>
-                    <label for="full_name"><b>Full Name:</b></label><br>
-                    <input type="text" id="full_name" name="full_name" placeholder="Enter your full name">
-                </div>
+        <form>
+            <label><b>Full Name:</b></label><br>
+            <input type="text" placeholder="Enter your full name">
                 
-                <br>
+            <br>
 
-                <div>
-                    <label for="email"><b>Email Address:</b></label><br>
-                    <input type="email" id="email" name="email" placeholder="example@email.com">
-                </div>
+            <label><b>Email Address:</b></label><br>
+            <input type="email" placeholder="example@email.com">
 
-                <br>
+            <br>
 
-                <div>
-                    <label for="phone"><b>Cell Phone Number:</b></label><br>
-                    <input type="tel" id="phone" name="phone" placeholder="071 234 5678">
-                </div>
+            <label><b>Cell Phone Number:</b></label><br>
+            <input type="tel" placeholder="071 234 5678">
 
-                <br>
+            <br>
 
-                <div>
-                    <label for="reason"><b>Reason for Contact:</b></label><br>
-                    <select id="reason" name="reason">
-                        <option value="dev">Just need a new project</option>
-                        <option value="sports">Rugby, Tennis or General Fitness</option>
-                        <option value="other">Just reaching out</option>
-                    </select>
-                </div>
+            <label><b>Reason for Contact:</b></label><br>
+            <select>
+                <option>Just need a new project</option>
+                <option>Rugby, Tennis or General Fitness</option>
+                <option>Just reaching out</option>
+            </select>
 
-                <br>
+            <br><br>
 
-                <div>
-                    <label for="message"><b>Message:</b></label><br>
-                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Talk to me..."></textarea>
-                </div>
+            <label><b>Message:</b></label><br>
+            <textarea rows="5" cols="40" placeholder="Talk to me..."></textarea>
                 
-                <br>
+            <br>
 
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
-    </main>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
 
-    <br><br>
+<footer>
+    <hr>
+    <a href="#"><b>EMAIL ME</b></a>
 
-    <footer>
-        <hr>
-        <a href="mailto:test@example.com" align="right"><b>EMAIL ME</b></a>
-
-        <div>
-            <p>
-                <a href="https://twitter.com/codetribe_za" target="_blank">X</a> | 
-                <a href="https://facebook.com/codetribeza" target="_blank">Facebook</a> | 
-                <a href="https://instagram.com/codetribe_za" target="_blank">Instagram</a>
-            </p>
-            <p><b>Address here</b><br>
-            Room 3040, MBK, University of Limpopo</p>
-        </div>
-    </footer>
+    <div>
+        <p>
+            <a href="https://twitter.com/codetribe_za">X</a> | 
+            <a href="https://facebook.com/codetribeza">Facebook</a> | 
+            <a href="https://instagram.com/codetribe_za">Instagram</a>
+        </p>
+        <p><b>My Address here</b><br>
+        Room 3040, MBK, University of Limpopo</p>
+    </div>
+</footer>
 
 </body>
 </html>
